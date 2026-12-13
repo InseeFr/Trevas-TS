@@ -14,12 +14,12 @@ describe("conditional", () => {
             IncompatibleTypeError
         );
     });
-    it.skip("supports case with null", () => {
+    it("supports case with null", () => {
         expect(interpret('case when null then "then" else "else"', {})).toEqual("else");
         expect(interpret('case when true then null else "else"', {})).toBeNull();
         expect(interpret('case when false then "then" else null', {})).toBeNull();
     });
-    it.skip("supports case", () => {
+    it("supports case", () => {
         expect(interpret('case when true then "then1" else "else"', {})).toEqual("then1");
         expect(interpret('case when false then "then1" when true then "then2" else "else"', {})).toEqual(
             "then2"

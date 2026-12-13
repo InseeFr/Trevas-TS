@@ -163,7 +163,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@making-sense/antlr4ng': ^3.0.16
+  '@making-sense/antlr4ng': ^3.0.17
   monaco-editor: ^0.56.0
 
 importers:
@@ -171,14 +171,14 @@ importers:
   .:
     dependencies:
       '@making-sense/antlr4ng':
-        specifier: ^3.0.16
-        version: 3.0.16(antlr4ng-cli@2.0.0)
+        specifier: ^3.0.17
+        version: 3.0.17(antlr4ng-cli@2.0.0)
       '@making-sense/vtl-2-1-antlr-tools-ts':
-        specifier: ^1.0.6
-        version: 1.0.6(@making-sense/antlr4ng@3.0.16(antlr4ng-cli@2.0.0))
+        specifier: ^1.1.0
+        version: 1.1.0(@making-sense/antlr4ng@3.0.17(antlr4ng-cli@2.0.0))
       danfojs:
         specifier: 1.1.2
-        version: 1.1.2(seedrandom@3.0.5)
+        version: 1.1.2(seedrandom@3.0.5)(supports-color@8.1.1)
       date-fns:
         specifier: ^4.4.0
         version: 4.4.0
@@ -191,10 +191,10 @@ importers:
     devDependencies:
       '@making-sense/antlr-editor':
         specifier: ^2.9.5
-        version: 2.9.5(antlr4ng-cli@2.0.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        version: 2.9.5(antlr4ng-cli@2.0.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)
       '@making-sense/vtl-2-1-monaco-tools-ts':
-        specifier: ^1.0.2
-        version: 1.0.2
+        specifier: ^1.1.0
+        version: 1.1.0
       '@storybook/addon-docs':
         specifier: 10.6.1
         version: 10.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))
@@ -203,13 +203,13 @@ importers:
         version: 10.6.1(@types/react@19.3.0)(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))
       '@storybook/addon-webpack5-compiler-swc':
         specifier: ^4.0.3
-        version: 4.0.3(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
+        version: 4.0.3(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
       '@storybook/react':
         specifier: 10.6.1
-        version: 10.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)
+        version: 10.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(supports-color@8.1.1)(typescript@5.9.3)
       '@storybook/react-webpack5':
         specifier: 10.6.1
-        version: 10.6.1(@swc/core@1.16.13)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(postcss@8.4.47)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)
+        version: 10.6.1(@swc/core@1.16.13)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(supports-color@8.1.1)(typescript@5.9.3)
       '@types/lodash.isequal':
         specifier: ^4.5.8
         version: 4.5.8
@@ -224,25 +224,25 @@ importers:
         version: 19.3.0(@types/react@19.3.0)
       '@typescript-eslint/eslint-plugin':
         specifier: ^8.71.1
-        version: 8.71.1(@typescript-eslint/parser@8.71.1(eslint@10.12.0)(typescript@5.9.3))(eslint@10.12.0)(typescript@5.9.3)
+        version: 8.71.1(@typescript-eslint/parser@8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       '@typescript-eslint/parser':
         specifier: ^8.71.1
-        version: 8.71.1(eslint@10.12.0)(typescript@5.9.3)
+        version: 8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       '@vitest/coverage-v8':
         specifier: ^5.0.3
         version: 5.0.3(vitest@5.0.3)
       eslint:
         specifier: ^10.12.0
-        version: 10.12.0
+        version: 10.12.0(supports-color@8.1.1)
       eslint-config-prettier:
         specifier: ^10.1.8
-        version: 10.1.8(eslint@10.12.0)
+        version: 10.1.8(eslint@10.12.0(supports-color@8.1.1))
       eslint-plugin-react-hooks:
         specifier: ^7.1.1
-        version: 7.1.1(eslint@10.12.0)
+        version: 7.1.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)
       eslint-plugin-storybook:
         specifier: 10.6.1
-        version: 10.6.1(eslint@10.12.0)(typescript@5.9.3)
+        version: 10.6.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       husky:
         specifier: ^9.1.7
         version: 9.1.7
@@ -275,13 +275,13 @@ importers:
         version: 8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1)
       vite-tsconfig-paths:
         specifier: ^6.1.1
-        version: 6.1.1(typescript@5.9.3)(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1))
+        version: 6.1.1(supports-color@8.1.1)(typescript@5.9.3)(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1))
       vitest:
         specifier: ^5.0.3
-        version: 5.0.3(@types/node@22.20.5)(@vitest/coverage-v8@5.0.3)(jsdom@16.7.0)(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1))
+        version: 5.0.3(@types/node@22.20.5)(@vitest/coverage-v8@5.0.3)(jsdom@16.7.0(supports-color@8.1.1))(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1))
       webpack:
         specifier: 5.111.1
-        version: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+        version: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
 
 packages:
 
@@ -705,19 +705,19 @@ packages:
       react: '>=19.0.0'
       react-dom: '>=19.0.0'
 
-  '@making-sense/antlr4ng@3.0.16':
-    resolution: {integrity: sha512-mh6VokrVIXYaVPkVd9uPMNFnYckSWXGGpRGIIWb6h1INoi53ubzazlqosapx+1LkzXGjHxBRlzP1wsmE1KwsDw==}
+  '@making-sense/antlr4ng@3.0.17':
+    resolution: {integrity: sha512-fpsGG7cXeqZwwiIZ16Endik/5lhR8qn7GPZ90/BJh3RrlgcWcnH0jWdsr1KJ0qECTbpHuYVCjtZ1AUtvP2Y0Wg==}
     peerDependencies:
       antlr4ng-cli: ^2.0.0
 
-  '@making-sense/vtl-2-1-antlr-tools-ts@1.0.6':
-    resolution: {integrity: sha512-/0Br22MKNrnssEMI94n3ztTjob9zK8TpEha5wM/n6Z1YWRIbidvFLtyoCf3C/Kh7Hm62q8AsnQ4NM3gyGgCF0Q==}
+  '@making-sense/vtl-2-1-antlr-tools-ts@1.1.0':
+    resolution: {integrity: sha512-SbpzhYU8aRK2XJTJCbrQPOgcmTxcZeV2lEpF+CRiXYHuCemdkGd2ntzKRQzmw1AiWG1UhYPc3+AxbTj8+xhzuQ==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
-      '@making-sense/antlr4ng': ^3.0.16
+      '@making-sense/antlr4ng': ^3.0.17
 
-  '@making-sense/vtl-2-1-monaco-tools-ts@1.0.2':
-    resolution: {integrity: sha512-sCelpsqLrQvo4CfRdEq8La/y9Z2I3PJAuiYtphoYxgwiS7He4J3R02xkuXDP0l9g1Z5DC50JQygtVJIOUR4yIQ==}
+  '@making-sense/vtl-2-1-monaco-tools-ts@1.1.0':
+    resolution: {integrity: sha512-gTQr75yDyVRr3++pwN1tQy6zlkkjI4Q4v/pYuWX9WUTJ1iv8DSgMovLEP17qWZ9Hj9rgbZS5znsfLCPzZnXT/A==}
 
   '@mdx-js/react@3.1.1':
     resolution: {integrity: sha512-f++rKLQgUVYDAtECQ6fn/is15GkEH9+nZPM3MS0RcxVqoTfawHvDlSCH7JbMhAM6uJ32v3eXLvLmLvjGu7PTQw==}
@@ -1626,11 +1626,6 @@ packages:
 
   ajv-formats@3.0.1:
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
-    peerDependencies:
-      ajv: ^8.0.0
-    peerDependenciesMeta:
-      ajv:
-        optional: true
 
   ajv-keywords@3.5.2:
     resolution: {integrity: sha512-5p6WTN0DdTGVQk6VjcEju19IgaHudalcfabD7yhDGeA6bcQnmL+CpveLJq/3hvfwd1aof6L386Ougkx6RfyMIQ==}
@@ -1656,7 +1651,6 @@ packages:
 
   ansi-html-community@0.0.8:
     resolution: {integrity: sha512-1APHAyr3+PCamwNw3bXCPp4HFLONZt/yIH0sZp0/469KWNTEy+qN5jQ3GVX6DMZ1UXAi34yVwtTeaG/HpBuuzw==}
-    engines: {'0': node >= 0.8.0}
     hasBin: true
 
   ansi-regex@5.0.1:
@@ -2775,6 +2769,7 @@ packages:
 
   node-abort-controller@3.1.1:
     resolution: {integrity: sha512-AGK2yQKIjRuqnc6VkX2Xj5d+QW8xZ87pa1UK6yA6ouUyuxfHuMP6umE5QK7UmTeOAymo+Zx1Fxiuw9rVx8taHQ==}
+    deprecated: This package is no longer needed on supported Node.js versions. Node.js 16+ includes AbortController and AbortSignal as built-in globals. All Node.js versions requiring this polyfill are end-of-life. Use the built-in globals instead.
 
   node-fetch@2.6.13:
     resolution: {integrity: sha512-StxNAxh15zr77QvvkmveSQ8uCQ4+v5FkvNTj0OESmiHu+VRi/gXArXtkWMElOsOUNLtUEvI4yS+rdtOHZTwlQA==}
@@ -3688,40 +3683,40 @@ snapshots:
 
   '@babel/compat-data@7.29.7': {}
 
-  '@babel/core@7.25.7':
+  '@babel/core@7.25.7(supports-color@8.1.1)':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@babel/code-frame': 7.25.7
       '@babel/generator': 7.25.7
       '@babel/helper-compilation-targets': 7.25.7
-      '@babel/helper-module-transforms': 7.25.7(@babel/core@7.25.7)
+      '@babel/helper-module-transforms': 7.25.7(@babel/core@7.25.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helpers': 7.25.7
       '@babel/parser': 7.25.7
       '@babel/template': 7.25.7
-      '@babel/traverse': 7.25.7
+      '@babel/traverse': 7.25.7(supports-color@8.1.1)
       '@babel/types': 7.25.7
       convert-source-map: 2.0.0
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
       gensync: 1.0.0-beta.2
       json5: 2.2.3
       semver: 6.3.1
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/core@7.29.7':
+  '@babel/core@7.29.7(supports-color@8.1.1)':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/generator': 7.29.8
       '@babel/helper-compilation-targets': 7.29.7
-      '@babel/helper-module-transforms': 7.29.7(@babel/core@7.29.7)
+      '@babel/helper-module-transforms': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helpers': 7.29.7
       '@babel/parser': 7.29.9
       '@babel/template': 7.29.7
-      '@babel/traverse': 7.29.8
+      '@babel/traverse': 7.29.8(supports-color@8.1.1)
       '@babel/types': 7.29.8
       '@jridgewell/remapping': 2.3.5
       convert-source-map: 2.0.0
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
       gensync: 1.0.0-beta.2
       json5: 2.2.3
       semver: 6.3.1
@@ -3761,42 +3756,42 @@ snapshots:
 
   '@babel/helper-globals@7.29.7': {}
 
-  '@babel/helper-module-imports@7.25.7':
+  '@babel/helper-module-imports@7.25.7(supports-color@8.1.1)':
     dependencies:
-      '@babel/traverse': 7.25.7
+      '@babel/traverse': 7.25.7(supports-color@8.1.1)
       '@babel/types': 7.25.7
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-module-imports@7.29.7':
+  '@babel/helper-module-imports@7.29.7(supports-color@8.1.1)':
     dependencies:
-      '@babel/traverse': 7.29.8
+      '@babel/traverse': 7.29.8(supports-color@8.1.1)
       '@babel/types': 7.29.8
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-module-transforms@7.25.7(@babel/core@7.25.7)':
+  '@babel/helper-module-transforms@7.25.7(@babel/core@7.25.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@babel/core': 7.25.7
-      '@babel/helper-module-imports': 7.25.7
-      '@babel/helper-simple-access': 7.25.7
+      '@babel/core': 7.25.7(supports-color@8.1.1)
+      '@babel/helper-module-imports': 7.25.7(supports-color@8.1.1)
+      '@babel/helper-simple-access': 7.25.7(supports-color@8.1.1)
       '@babel/helper-validator-identifier': 7.25.7
-      '@babel/traverse': 7.25.7
+      '@babel/traverse': 7.25.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-module-transforms@7.29.7(@babel/core@7.29.7)':
+  '@babel/helper-module-transforms@7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@babel/core': 7.29.7
-      '@babel/helper-module-imports': 7.29.7
+      '@babel/core': 7.29.7(supports-color@8.1.1)
+      '@babel/helper-module-imports': 7.29.7(supports-color@8.1.1)
       '@babel/helper-validator-identifier': 7.29.7
-      '@babel/traverse': 7.29.8
+      '@babel/traverse': 7.29.8(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-simple-access@7.25.7':
+  '@babel/helper-simple-access@7.25.7(supports-color@8.1.1)':
     dependencies:
-      '@babel/traverse': 7.25.7
+      '@babel/traverse': 7.25.7(supports-color@8.1.1)
       '@babel/types': 7.25.7
     transitivePeerDependencies:
       - supports-color
@@ -3854,19 +3849,19 @@ snapshots:
       '@babel/parser': 7.29.9
       '@babel/types': 7.29.8
 
-  '@babel/traverse@7.25.7':
+  '@babel/traverse@7.25.7(supports-color@8.1.1)':
     dependencies:
       '@babel/code-frame': 7.25.7
       '@babel/generator': 7.25.7
       '@babel/parser': 7.25.7
       '@babel/template': 7.25.7
       '@babel/types': 7.25.7
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
       globals: 11.12.0
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/traverse@7.29.8':
+  '@babel/traverse@7.29.8(supports-color@8.1.1)':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/generator': 7.29.8
@@ -3874,7 +3869,7 @@ snapshots:
       '@babel/parser': 7.29.9
       '@babel/template': 7.29.7
       '@babel/types': 7.29.8
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -4007,17 +4002,17 @@ snapshots:
   '@esbuild/win32-x64@0.23.1':
     optional: true
 
-  '@eslint-community/eslint-utils@4.10.1(eslint@10.12.0)':
+  '@eslint-community/eslint-utils@4.10.1(eslint@10.12.0(supports-color@8.1.1))':
     dependencies:
-      eslint: 10.12.0
+      eslint: 10.12.0(supports-color@8.1.1)
       eslint-visitor-keys: 3.4.3
 
   '@eslint-community/regexpp@4.12.2': {}
 
-  '@eslint/config-array@0.23.5':
+  '@eslint/config-array@0.23.5(supports-color@8.1.1)':
     dependencies:
       '@eslint/object-schema': 3.0.5
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
       minimatch: 10.2.6
     transitivePeerDependencies:
       - supports-color
@@ -4100,11 +4095,11 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@making-sense/antlr-editor@2.9.5(antlr4ng-cli@2.0.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+  '@making-sense/antlr-editor@2.9.5(antlr4ng-cli@2.0.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)':
     dependencies:
-      '@making-sense/antlr4ng': 3.0.16(antlr4ng-cli@2.0.0)
+      '@making-sense/antlr4ng': 3.0.17(antlr4ng-cli@2.0.0)
       '@monaco-editor/react': 4.7.0(monaco-editor@0.56.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@8.1.1)
       monaco-editor: 0.56.0
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
@@ -4112,15 +4107,15 @@ snapshots:
       - antlr4ng-cli
       - supports-color
 
-  '@making-sense/antlr4ng@3.0.16(antlr4ng-cli@2.0.0)':
+  '@making-sense/antlr4ng@3.0.17(antlr4ng-cli@2.0.0)':
     dependencies:
       antlr4ng-cli: 2.0.0
 
-  '@making-sense/vtl-2-1-antlr-tools-ts@1.0.6(@making-sense/antlr4ng@3.0.16(antlr4ng-cli@2.0.0))':
+  '@making-sense/vtl-2-1-antlr-tools-ts@1.1.0(@making-sense/antlr4ng@3.0.17(antlr4ng-cli@2.0.0))':
     dependencies:
-      '@making-sense/antlr4ng': 3.0.16(antlr4ng-cli@2.0.0)
+      '@making-sense/antlr4ng': 3.0.17(antlr4ng-cli@2.0.0)
 
-  '@making-sense/vtl-2-1-monaco-tools-ts@1.0.2': {}
+  '@making-sense/vtl-2-1-monaco-tools-ts@1.1.0': {}
 
   '@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0)':
     dependencies:
@@ -4352,32 +4347,32 @@ snapshots:
       '@types/react': 19.3.0
       react: 19.3.0
 
-  '@storybook/addon-webpack5-compiler-swc@4.0.3(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))':
+  '@storybook/addon-webpack5-compiler-swc@4.0.3(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))':
     dependencies:
       '@swc/core': 1.16.13
       storybook: 10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0)
-      swc-loader: 0.2.7(@swc/core@1.16.13)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
+      swc-loader: 0.2.7(@swc/core@1.16.13)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
     transitivePeerDependencies:
       - '@swc/helpers'
       - webpack
 
-  '@storybook/builder-webpack5@10.6.1(@swc/core@1.16.13)(postcss@8.4.47)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)':
+  '@storybook/builder-webpack5@10.6.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)':
     dependencies:
       '@storybook/core-webpack': 10.6.1(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))
       case-sensitive-paths-webpack-plugin: 2.4.0
       cjs-module-lexer: 1.4.1
-      css-loader: 7.1.5(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
+      css-loader: 7.1.5(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
       es-module-lexer: 1.5.4
-      fork-ts-checker-webpack-plugin: 9.1.0(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
-      html-webpack-plugin: 5.6.8(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
+      fork-ts-checker-webpack-plugin: 9.1.0(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
+      html-webpack-plugin: 5.6.8(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
       magic-string: 1.4.3
       semver: 7.8.5
       storybook: 10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0)
-      style-loader: 4.0.0(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
-      terser-webpack-plugin: 5.6.1(@swc/core@1.16.13)(postcss@8.4.47)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
+      style-loader: 4.0.0(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
+      terser-webpack-plugin: 5.6.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
       ts-dedent: 2.2.0
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
-      webpack-dev-middleware: 6.1.3(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
+      webpack-dev-middleware: 6.1.3(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
       webpack-hot-middleware: 2.26.1
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
@@ -4413,20 +4408,20 @@ snapshots:
     dependencies:
       react: 19.3.0
 
-  '@storybook/preset-react-webpack@10.6.1(@swc/core@1.16.13)(postcss@8.4.47)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)':
+  '@storybook/preset-react-webpack@10.6.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@storybook/core-webpack': 10.6.1(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))
-      '@storybook/react-docgen-typescript-plugin': 1.0.6--canary.9.0c3f3b7.0(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
+      '@storybook/react-docgen-typescript-plugin': 1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
       '@types/semver': 7.8.0
       magic-string: 1.4.3
       react: 19.3.0
-      react-docgen: 8.0.4
+      react-docgen: 8.0.4(supports-color@8.1.1)
       react-dom: 19.3.0(react@19.3.0)
       resolve: 1.22.8
       semver: 7.8.5
       storybook: 10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0)
       tsconfig-paths: 4.2.0
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -4449,9 +4444,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))':
+  '@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.0c3f3b7.0(supports-color@8.1.1)(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))':
     dependencies:
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
       endent: 2.1.0
       find-cache-dir: 3.3.2
       flat-cache: 3.2.0
@@ -4459,7 +4454,7 @@ snapshots:
       react-docgen-typescript: 2.2.2(typescript@5.9.3)
       tslib: 2.7.0
       typescript: 5.9.3
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
     transitivePeerDependencies:
       - supports-color
 
@@ -4472,11 +4467,11 @@ snapshots:
       '@types/react': 19.3.0
       '@types/react-dom': 19.3.0(@types/react@19.3.0)
 
-  '@storybook/react-webpack5@10.6.1(@swc/core@1.16.13)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(postcss@8.4.47)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)':
+  '@storybook/react-webpack5@10.6.1(@swc/core@1.16.13)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
-      '@storybook/builder-webpack5': 10.6.1(@swc/core@1.16.13)(postcss@8.4.47)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)
-      '@storybook/preset-react-webpack': 10.6.1(@swc/core@1.16.13)(postcss@8.4.47)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)
-      '@storybook/react': 10.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)
+      '@storybook/builder-webpack5': 10.6.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)
+      '@storybook/preset-react-webpack': 10.6.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(supports-color@8.1.1)(typescript@5.9.3)
+      '@storybook/react': 10.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(supports-color@8.1.1)(typescript@5.9.3)
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
       storybook: 10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0)
@@ -4505,12 +4500,12 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@storybook/react@10.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(typescript@5.9.3)':
+  '@storybook/react@10.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/react-dom-shim': 10.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(storybook@10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0))
       react: 19.3.0
-      react-docgen: 8.0.4
+      react-docgen: 8.0.4(supports-color@8.1.1)
       react-docgen-typescript: 2.2.2(typescript@5.9.3)
       react-dom: 19.3.0(react@19.3.0)
       storybook: 10.6.1(@types/react@19.3.0)(prettier@3.9.9)(react@19.3.0)
@@ -4760,15 +4755,15 @@ snapshots:
 
   '@types/webgl2@0.0.6': {}
 
-  '@typescript-eslint/eslint-plugin@8.71.1(@typescript-eslint/parser@8.71.1(eslint@10.12.0)(typescript@5.9.3))(eslint@10.12.0)(typescript@5.9.3)':
+  '@typescript-eslint/eslint-plugin@8.71.1(@typescript-eslint/parser@8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.2
-      '@typescript-eslint/parser': 8.71.1(eslint@10.12.0)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       '@typescript-eslint/scope-manager': 8.71.1
-      '@typescript-eslint/type-utils': 8.71.1(eslint@10.12.0)(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.71.1(eslint@10.12.0)(typescript@5.9.3)
+      '@typescript-eslint/type-utils': 8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
+      '@typescript-eslint/utils': 8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       '@typescript-eslint/visitor-keys': 8.71.1
-      eslint: 10.12.0
+      eslint: 10.12.0(supports-color@8.1.1)
       ignore: 7.0.12
       natural-compare: 1.4.0
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -4776,23 +4771,23 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/parser@8.71.1(eslint@10.12.0)(typescript@5.9.3)':
+  '@typescript-eslint/parser@8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.71.1
       '@typescript-eslint/types': 8.71.1
-      '@typescript-eslint/typescript-estree': 8.71.1(typescript@5.9.3)
+      '@typescript-eslint/typescript-estree': 8.71.1(supports-color@8.1.1)(typescript@5.9.3)
       '@typescript-eslint/visitor-keys': 8.71.1
-      debug: 4.4.3
-      eslint: 10.12.0
+      debug: 4.4.3(supports-color@8.1.1)
+      eslint: 10.12.0(supports-color@8.1.1)
       typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/project-service@8.71.1(typescript@5.9.3)':
+  '@typescript-eslint/project-service@8.71.1(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@typescript-eslint/tsconfig-utils': 8.71.1(typescript@5.9.3)
       '@typescript-eslint/types': 8.71.1
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@8.1.1)
       typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
@@ -4806,13 +4801,13 @@ snapshots:
     dependencies:
       typescript: 5.9.3
 
-  '@typescript-eslint/type-utils@8.71.1(eslint@10.12.0)(typescript@5.9.3)':
+  '@typescript-eslint/type-utils@8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@typescript-eslint/types': 8.71.1
-      '@typescript-eslint/typescript-estree': 8.71.1(typescript@5.9.3)
-      '@typescript-eslint/utils': 8.71.1(eslint@10.12.0)(typescript@5.9.3)
-      debug: 4.4.3
-      eslint: 10.12.0
+      '@typescript-eslint/typescript-estree': 8.71.1(supports-color@8.1.1)(typescript@5.9.3)
+      '@typescript-eslint/utils': 8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
+      debug: 4.4.3(supports-color@8.1.1)
+      eslint: 10.12.0(supports-color@8.1.1)
       ts-api-utils: 2.5.0(typescript@5.9.3)
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -4820,13 +4815,13 @@ snapshots:
 
   '@typescript-eslint/types@8.71.1': {}
 
-  '@typescript-eslint/typescript-estree@8.71.1(typescript@5.9.3)':
+  '@typescript-eslint/typescript-estree@8.71.1(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
-      '@typescript-eslint/project-service': 8.71.1(typescript@5.9.3)
+      '@typescript-eslint/project-service': 8.71.1(supports-color@8.1.1)(typescript@5.9.3)
       '@typescript-eslint/tsconfig-utils': 8.71.1(typescript@5.9.3)
       '@typescript-eslint/types': 8.71.1
       '@typescript-eslint/visitor-keys': 8.71.1
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@8.1.1)
       minimatch: 10.2.6
       semver: 7.8.5
       tinyglobby: 0.2.17
@@ -4835,13 +4830,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.71.1(eslint@10.12.0)(typescript@5.9.3)':
+  '@typescript-eslint/utils@8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.12.0)
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.12.0(supports-color@8.1.1))
       '@typescript-eslint/scope-manager': 8.71.1
       '@typescript-eslint/types': 8.71.1
-      '@typescript-eslint/typescript-estree': 8.71.1(typescript@5.9.3)
-      eslint: 10.12.0
+      '@typescript-eslint/typescript-estree': 8.71.1(supports-color@8.1.1)(typescript@5.9.3)
+      eslint: 10.12.0(supports-color@8.1.1)
       typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
@@ -4861,7 +4856,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.0.3(@types/node@22.20.5)(@vitest/coverage-v8@5.0.3)(jsdom@16.7.0)(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1))
+      vitest: 5.0.3(@types/node@22.20.5)(@vitest/coverage-v8@5.0.3)(jsdom@16.7.0(supports-color@8.1.1))(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1))
 
   '@vitest/expect@3.2.4':
     dependencies:
@@ -5012,14 +5007,14 @@ snapshots:
 
   adler-32@1.3.1: {}
 
-  agent-base@6.0.2:
+  agent-base@6.0.2(supports-color@8.1.1):
     dependencies:
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  ajv-formats@3.0.1(ajv@8.20.0):
-    optionalDependencies:
+  ajv-formats@3.0.1:
+    dependencies:
       ajv: 8.20.0
 
   ajv-keywords@3.5.2(ajv@6.12.6):
@@ -5267,7 +5262,7 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  css-loader@7.1.5(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47)):
+  css-loader@7.1.5(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)):
     dependencies:
       icss-utils: 5.1.0(postcss@8.4.47)
       postcss: 8.4.47
@@ -5278,7 +5273,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       semver: 7.8.5
     optionalDependencies:
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
 
   css-select@4.3.0:
     dependencies:
@@ -5304,14 +5299,14 @@ snapshots:
 
   csstype@3.2.3: {}
 
-  danfojs@1.1.2(seedrandom@3.0.5):
+  danfojs@1.1.2(seedrandom@3.0.5)(supports-color@8.1.1):
     dependencies:
       '@tensorflow/tfjs': 3.21.0(seedrandom@3.0.5)
       mathjs: 9.4.4
       papaparse: 5.4.1
       plotly.js-dist-min: 2.8.0
       table: 6.7.1
-      xlsx: 0.17.2
+      xlsx: 0.17.2(supports-color@8.1.1)
     transitivePeerDependencies:
       - bufferutil
       - canvas
@@ -5328,13 +5323,17 @@ snapshots:
 
   date-fns@4.4.0: {}
 
-  debug@4.3.7:
+  debug@4.3.7(supports-color@8.1.1):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 8.1.1
 
-  debug@4.4.3:
+  debug@4.4.3(supports-color@8.1.1):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 8.1.1
 
   decimal.js@10.4.3: {}
 
@@ -5474,26 +5473,26 @@ snapshots:
     optionalDependencies:
       source-map: 0.6.1
 
-  eslint-config-prettier@10.1.8(eslint@10.12.0):
+  eslint-config-prettier@10.1.8(eslint@10.12.0(supports-color@8.1.1)):
     dependencies:
-      eslint: 10.12.0
+      eslint: 10.12.0(supports-color@8.1.1)
 
-  eslint-plugin-react-hooks@7.1.1(eslint@10.12.0):
+  eslint-plugin-react-hooks@7.1.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
-      '@babel/core': 7.25.7
+      '@babel/core': 7.25.7(supports-color@8.1.1)
       '@babel/parser': 7.25.7
-      eslint: 10.12.0
+      eslint: 10.12.0(supports-color@8.1.1)
       hermes-parser: 0.25.1
       zod: 4.6.5
       zod-validation-error: 4.0.2(zod@4.6.5)
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-storybook@10.6.1(eslint@10.12.0)(typescript@5.9.3):
+  eslint-plugin-storybook@10.6.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3):
     dependencies:
       '@typescript-eslint/types': 8.71.1
-      '@typescript-eslint/utils': 8.71.1(eslint@10.12.0)(typescript@5.9.3)
-      eslint: 10.12.0
+      '@typescript-eslint/utils': 8.71.1(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
+      eslint: 10.12.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -5509,11 +5508,11 @@ snapshots:
 
   eslint-visitor-keys@5.0.1: {}
 
-  eslint@10.12.0:
+  eslint@10.12.0(supports-color@8.1.1):
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.12.0)
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.12.0(supports-color@8.1.1))
       '@eslint-community/regexpp': 4.12.2
-      '@eslint/config-array': 0.23.5
+      '@eslint/config-array': 0.23.5(supports-color@8.1.1)
       '@eslint/config-helpers': 0.7.0
       '@eslint/core': 1.2.1
       '@eslint/plugin-kit': 0.7.3
@@ -5523,7 +5522,7 @@ snapshots:
       '@types/estree': 1.0.6
       ajv: 6.15.0
       cross-spawn: 7.0.6
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
       escape-string-regexp: 4.0.0
       eslint-scope: 9.1.2
       eslint-visitor-keys: 5.0.1
@@ -5630,7 +5629,7 @@ snapshots:
 
   flatted@3.4.4: {}
 
-  fork-ts-checker-webpack-plugin@9.1.0(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47)):
+  fork-ts-checker-webpack-plugin@9.1.0(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)):
     dependencies:
       '@babel/code-frame': 7.25.7
       chalk: 4.1.2
@@ -5645,7 +5644,7 @@ snapshots:
       semver: 7.8.5
       tapable: 2.3.3
       typescript: 5.9.3
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
 
   form-data@3.0.1:
     dependencies:
@@ -5741,7 +5740,7 @@ snapshots:
       relateurl: 0.2.7
       terser: 5.51.2
 
-  html-webpack-plugin@5.6.8(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47)):
+  html-webpack-plugin@5.6.8(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)):
     dependencies:
       '@types/html-minifier-terser': 6.1.0
       html-minifier-terser: 6.1.0
@@ -5749,7 +5748,7 @@ snapshots:
       pretty-error: 4.0.0
       tapable: 2.3.3
     optionalDependencies:
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
 
   htmlparser2@6.1.0:
     dependencies:
@@ -5758,18 +5757,18 @@ snapshots:
       domutils: 2.8.0
       entities: 2.2.0
 
-  http-proxy-agent@4.0.1:
+  http-proxy-agent@4.0.1(supports-color@8.1.1):
     dependencies:
       '@tootallnate/once': 1.1.2
-      agent-base: 6.0.2
-      debug: 4.3.7
+      agent-base: 6.0.2(supports-color@8.1.1)
+      debug: 4.3.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@5.0.1:
+  https-proxy-agent@5.0.1(supports-color@8.1.1):
     dependencies:
-      agent-base: 6.0.2
-      debug: 4.3.7
+      agent-base: 6.0.2(supports-color@8.1.1)
+      debug: 4.3.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -5849,7 +5848,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  jsdom@16.7.0:
+  jsdom@16.7.0(supports-color@8.1.1):
     dependencies:
       abab: 2.0.6
       acorn: 8.12.1
@@ -5862,8 +5861,8 @@ snapshots:
       escodegen: 2.1.0
       form-data: 3.0.1
       html-encoding-sniffer: 2.0.1
-      http-proxy-agent: 4.0.1
-      https-proxy-agent: 5.0.1
+      http-proxy-agent: 4.0.1(supports-color@8.1.1)
+      https-proxy-agent: 5.0.1(supports-color@8.1.1)
       is-potential-custom-element-name: 1.0.1
       nwsapi: 2.2.13
       parse5: 6.0.1
@@ -6076,15 +6075,18 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.13.0(@swc/core@1.16.13)(postcss@8.4.47)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47)):
+  minimizer-webpack-plugin@5.13.0(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.2
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
     optionalDependencies:
       '@swc/core': 1.16.13
+      clean-css: 5.3.3
+      html-minifier-terser: 6.1.0
+      lightningcss: 1.33.0
       postcss: 8.4.47
 
   monaco-editor@0.56.0:
@@ -6336,10 +6338,10 @@ snapshots:
     dependencies:
       typescript: 5.9.3
 
-  react-docgen@8.0.4:
+  react-docgen@8.0.4(supports-color@8.1.1):
     dependencies:
-      '@babel/core': 7.29.7
-      '@babel/traverse': 7.29.8
+      '@babel/core': 7.29.7(supports-color@8.1.1)
+      '@babel/traverse': 7.29.8(supports-color@8.1.1)
       '@babel/types': 7.29.8
       '@types/babel__core': 7.20.5
       '@types/babel__traverse': 7.28.0
@@ -6450,7 +6452,7 @@ snapshots:
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
-      ajv-formats: 3.0.1(ajv@8.20.0)
+      ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
   seedrandom@3.0.5: {}
@@ -6554,9 +6556,9 @@ snapshots:
     dependencies:
       min-indent: 1.0.1
 
-  style-loader@4.0.0(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47)):
+  style-loader@4.0.0(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)):
     dependencies:
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
 
   supports-color@5.5.0:
     dependencies:
@@ -6572,11 +6574,11 @@ snapshots:
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
-  swc-loader@0.2.7(@swc/core@1.16.13)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47)):
+  swc-loader@0.2.7(@swc/core@1.16.13)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)):
     dependencies:
       '@swc/core': 1.16.13
       '@swc/counter': 0.1.3
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
 
   symbol-tree@3.2.4: {}
 
@@ -6591,15 +6593,18 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  terser-webpack-plugin@5.6.1(@swc/core@1.16.13)(postcss@8.4.47)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47)):
+  terser-webpack-plugin@5.6.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.25
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.2
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
     optionalDependencies:
       '@swc/core': 1.16.13
+      clean-css: 5.3.3
+      html-minifier-terser: 6.1.0
+      lightningcss: 1.33.0
       postcss: 8.4.47
 
   terser@5.51.2:
@@ -6715,9 +6720,9 @@ snapshots:
 
   utila@0.4.0: {}
 
-  vite-tsconfig-paths@6.1.1(typescript@5.9.3)(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1)):
+  vite-tsconfig-paths@6.1.1(supports-color@8.1.1)(typescript@5.9.3)(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
       globrex: 0.1.2
       tsconfck: 3.1.3(typescript@5.9.3)
       vite: 8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1)
@@ -6738,7 +6743,7 @@ snapshots:
       terser: 5.51.2
       yaml: 2.9.1
 
-  vitest@5.0.3(@types/node@22.20.5)(@vitest/coverage-v8@5.0.3)(jsdom@16.7.0)(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1)):
+  vitest@5.0.3(@types/node@22.20.5)(@vitest/coverage-v8@5.0.3)(jsdom@16.7.0(supports-color@8.1.1))(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/mocker': 5.0.3(vite@8.3.3(@types/node@22.20.5)(terser@5.51.2)(yaml@2.9.1))
@@ -6757,7 +6762,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.20.5
       '@vitest/coverage-v8': 5.0.3(vitest@5.0.3)
-      jsdom: 16.7.0
+      jsdom: 16.7.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - msw
 
@@ -6779,7 +6784,7 @@ snapshots:
 
   webidl-conversions@6.1.0: {}
 
-  webpack-dev-middleware@6.1.3(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47)):
+  webpack-dev-middleware@6.1.3(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)):
     dependencies:
       colorette: 2.0.20
       memfs: 3.5.3
@@ -6787,7 +6792,7 @@ snapshots:
       range-parser: 1.2.1
       schema-utils: 4.5.0
     optionalDependencies:
-      webpack: 5.111.1(@swc/core@1.16.13)(postcss@8.4.47)
+      webpack: 5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)
 
   webpack-hot-middleware@2.26.1:
     dependencies:
@@ -6799,7 +6804,7 @@ snapshots:
 
   webpack-virtual-modules@0.6.2: {}
 
-  webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47):
+  webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -6813,7 +6818,7 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.13.0(@swc/core@1.16.13)(postcss@8.4.47)(webpack@5.111.1(@swc/core@1.16.13)(postcss@8.4.47))
+      minimizer-webpack-plugin: 5.13.0(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47)(webpack@5.111.1(@swc/core@1.16.13)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.4.47))
       schema-utils: 4.5.0
       tapable: 2.3.3
       watchpack: 2.5.2
@@ -6863,10 +6868,10 @@ snapshots:
 
   word-wrap@1.2.5: {}
 
-  word@0.4.0:
+  word@0.4.0(supports-color@8.1.1):
     dependencies:
       cfb: 1.2.2
-      jsdom: 16.7.0
+      jsdom: 16.7.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - bufferutil
       - canvas
@@ -6889,7 +6894,7 @@ snapshots:
     dependencies:
       is-wsl: 3.1.1
 
-  xlsx@0.17.2:
+  xlsx@0.17.2(supports-color@8.1.1):
     dependencies:
       adler-32: 1.2.0
       cfb: 1.2.2
@@ -6900,7 +6905,7 @@ snapshots:
       fflate: 0.3.11
       ssf: 0.11.2
       wmf: 1.0.2
-      word: 0.4.0
+      word: 0.4.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - bufferutil
       - canvas

@@ -9,6 +9,16 @@ custom_edit_url: null
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Card from '@theme/Card';
 
+### Grammar and parser stack
+
+Trevas TS consumes the same VTL 2.1 surface as Trevas Java:
+
+- Official SDMX-VTL 2.1 grammars
+- Sole intentional delta: `expr` / `exprComponent` deduplication (no parallel component cascade)
+- Generated TypeScript lexer/parser from `@making-sense/vtl-2-1-antlr-tools-ts` on `@making-sense/antlr4ng`
+
+Do not rely on older fork-only atoms (`levenshtein` as a grammar keyword, comment-in-AST, `TIME_UNIT`, enabled `customPivot`, etc.).
+
 ### Import the Trevas TS engine
 
 ```bash

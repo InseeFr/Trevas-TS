@@ -1,11 +1,14 @@
 overrides:
-  '@making-sense/antlr4ng': ^3.0.16
+  '@making-sense/antlr4ng': ^3.0.17
   monaco-editor: ^0.56.0
 
 minimumReleaseAgeExclude:
   - electron-to-chromium
   - tinybench
   - vite
+  - '@making-sense/antlr4ng@3.0.17'
+  - '@making-sense/vtl-2-1-antlr-tools-ts@1.1.0'
+  - '@making-sense/vtl-2-1-monaco-tools-ts@1.1.0'
 
 allowBuilds:
   '@swc/core': true

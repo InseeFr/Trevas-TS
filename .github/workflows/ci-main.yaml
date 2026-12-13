@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -32,10 +32,10 @@ jobs:
   #   steps:
   #     - name: Get branch name
   #       id: branch-name
-  #       uses: tj-actions/branch-names@v8
+  #       uses: tj-actions/branch-names@v9
   #     - uses: actions/checkout@v6
   #     - name: Install pnpm
-  #       uses: pnpm/action-setup@v4
+  #       uses: pnpm/action-setup@v6
   #     - uses: actions/setup-node@v6
   #       with:
   #         node-version: 24
@@ -74,7 +74,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - id: version
-        uses: notiz-dev/github-action-json-property@release
+        uses: notiz-dev/github-action-json-property@v0.2.0
         with:
           path: "package.json"
           prop_path: "version"
@@ -94,7 +94,7 @@ jobs:
     needs:
       - check_if_version_upgraded
     steps:
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           name: Release ${{ needs.check_if_version_upgraded.outputs.version }}
           tag_name: ${{ needs.check_if_version_upgraded.outputs.version }}
@@ -121,7 +121,7 @@ jobs:
         with:
           ref: ${{ github.ref }}
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v6
         with:
           node-version: 24
