@@ -9,7 +9,8 @@ describe("literal", () => {
         expect(interpret("-12345", {})).toEqual(-12345);
     });
     it("should preserve number literals", () => {
-        expect(interpret("1.", {})).toEqual(1.0);
+        // Official SDMX-VTL 2.1: NUMBER_CONSTANT is INTEGER '.' INTEGER (trailing dot alone is IDENTIFIER).
+        expect(interpret("1.0", {})).toEqual(1.0);
         expect(interpret("1.1", {})).toEqual(1.1);
     });
     // TODO: https://github.com/InseeFr/VTL-Tools/issues/36
