@@ -29,7 +29,9 @@ Have a look to the <a href={useBaseUrl('/coverage')}>coverage</a> section for mo
 
 ### Trevas TS >= 1.0.0
 
-The version of VTL is 2.1.
+The version of VTL is **2.1**.
+
+The parser grammar matches [Trevas (Java)](https://github.com/InseeFr/Trevas): official **SDMX-VTL 2.1** plus the same single `expr` / `exprComponent` deduplication patch, shipped via [`@making-sense/vtl-2-1-antlr-tools-ts`](https://www.npmjs.com/package/@making-sense/vtl-2-1-antlr-tools-ts) (runtime [`@making-sense/antlr4ng`](https://www.npmjs.com/package/@making-sense/antlr4ng)).
 
 The library exposes the `interpret` function, taking 2 arguments, the VTL expression and a bindings object.
 
