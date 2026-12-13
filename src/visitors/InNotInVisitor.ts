@@ -3,6 +3,9 @@ import {
     ExprContext,
     InNotInExprContext,
     ListsContext,
+    ScalarItemContext,
+    ScalarWithCastContext,
+    SimpleScalarContext,
     ValueDomainIDContext,
     Parser as VtlParser,
     Visitor as VtlVisitor
@@ -20,6 +23,47 @@ class InNotInVisitor extends VtlVisitor<VisitorResult> {
     }
 
     /**
+     * Resolve official {@code scalarItem}: constant or CAST(constant, type[, mask]).
+     * List literals use curly braces: {@code expr in { a, b }}.
+     */
+    private resolveScalarItem = (item: ScalarItemContext): VisitorResult => {
+        if (item instanceof SimpleScalarContext) {
+            return this.exprVisitor.visit(item.constant() as ConstantContext) as VisitorResult;
+        }
+        if (item instanceof ScalarWithCastContext) {
+            // Prefer CAST through the expression visitor by wrapping as a temporary CAST expr
+            // is heavy; evaluate constant then apply the same cast operator path.
+            const constant = this.exprVisitor.visit(item.constant() as ConstantContext) as VisitorResult;
+            const typeCtx = item.basicScalarType();
+            // @ts-expect-error ANTLR child token
+            const targetType: number | undefined = typeCtx?.children?.[0]?.symbol?.type;
+            if (targetType === undefined) {
+                throw new Error("cast scalarItem requires a basic scalar type");
+            }
+            return {
+                resolve: (bindings: Bindings) => {
+                    const value = constant.resolve(bindings);
+                    if (value === null) return null;
+                    switch (targetType) {
+                        case VtlParser.INTEGER:
+                            return parseInt(String(value), 10);
+                        case VtlParser.NUMBER:
+                            return parseFloat(String(value));
+                        case VtlParser.BOOLEAN:
+                            return Boolean(value);
+                        case VtlParser.STRING:
+                            return String(value);
+                        default:
+                            throw new Error(`unsupported cast target in list scalarItem: ${targetType}`);
+                    }
+                },
+                type: targetType
+            };
+        }
+        throw new Error("unsupported scalarItem in list");
+    };
+
+    /**
      * Assume we only support ValueDomain in bindings as elements
      * @param {*} ctx
      * @returns
@@ -31,19 +75,20 @@ class InNotInVisitor extends VtlVisitor<VisitorResult> {
         ensureContextAreDefined(left);
 
         const leftExpr = this.exprVisitor.visit(left as ExprContext);
-        const listConstants = (ctx.lists() as ListsContext)?.constant();
+        const listsCtx = ctx.lists() as ListsContext | null;
+        const scalarItems = listsCtx?.scalarItem() ?? null;
         // Add babel loader for ??
         const value = ctx.valueDomainID()
-            ? (ctx.valueDomainID() as ValueDomainIDContext).children[0].getText()
+            ? (ctx.valueDomainID() as ValueDomainIDContext).children![0]!.getText()
             : null;
         return {
             resolve: (bindings: Bindings) => {
-                let list;
-                if (listConstants) {
-                    list = listConstants.map((a: ConstantContext) => this.exprVisitor.visit(a));
+                let list: unknown[];
+                if (scalarItems && scalarItems.length > 0) {
+                    list = scalarItems.map(item => this.resolveScalarItem(item).resolve(bindings));
                 } else if (value && bindings[value]) {
                     const ds = bindings[value] as Dataset;
-                    list = Object.values(ds.dataPoints)[0];
+                    list = Object.values(ds.dataPoints)[0] as unknown[];
                 } else return null;
                 const resolvedLeftExpr = leftExpr?.resolve(bindings);
                 if (resolvedLeftExpr === null) return null;
